@@ -1,90 +1,250 @@
-<!Doctype Html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owen Pauptit | Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <nav>
+        <div class="logo">Owen Pauptit</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#cv">CV</a></li>
+        </ul>
+    </nav>
+    <section id="home">
 
-  <h1>Owen Pauptit</h1>
-
-  <div class = "darkmode">Dark Mode: 
-      <input id="darkMode" type = "checkbox" checked="true" onclick="changeColourMode()"/></div>
-
-<div class="content">
-    
-
-  <div  class="image-block">
-    <img src="carsegowan.jpg"/>
-    <div>
-
-  <h2>Who I am</h2>
-<p>Hello! I'm a PhD student at the University of Edinburgh interested in ecological statistics, looking into biodiversity quantification.
-        I'm fascinated by both statistics and ecology, so please reach out if you'd like to chat about either! 
-    
-<p>As well as being interested in the theory, I love to join volunteer conservation work whenever I can.
-    I spend most of my weekends with the Lothians Conservation Volunteers, acting on the committee as Tools Officer and one of the task leaders.
-        </p>
+        <h1>Hello!</h1>
         
-        <p>When not working or volunteering, I'm keen for pretty much any outdoor activity, from rock climbing to ultramarathons and cycle touring to wild swimming.</p>
-    </div>
-  </div>
-  
-
-  <br/>      
-  <hr>
-
-  <div class="image-block">
-    <div>
-  <h2>Research</h2>
-
-<p>I have just begun my PhD research into the statistical issues associated with the quantification of biodiversity,
-     co-funded by the School of Mathematics at the University of Edinburgh and NERC, through the E5 DTP.</p>
-        <p>My undergraduate project, supervised by David Sterratt and Vanda Inacio and inspired by Gelman et al (2007),
-            looked at developing a Bayesian hierarchical model to investigate ethnic 
-            bias in police stop and search in England and Wales. In 2025, I presented this work 
-            to the Royal Statistical Society's Edinburgh local group as well as in the Instutute for Adaptive 
-            and Neural Computation's seminar series at the University of Edinburgh.</p>
-        <p>I spent the summer of 2024 working at McGill University, Montreal, within the Pulse Breeding and Genetics Research Laboratory, supervised by Professor Valerio Hoyos-Villegas and fully funded by MITACS
-             . We investigated and benchmarked the use of 
-            ensemble methods (including ensemble deep learning) for genomic prediction in common bean across several sites in North America. 
-            Our paper <a href="https://doi.org/10.1002/tpg2.70057"><q>Environment ensemble models for genomic prediction in common bean (<em>Phaseolus vulgaris</em> L.)</q></a> is now published in 
-            The Plant Genome.</p>
-</div>
-    <img src="taynish.jpg"/>
-  </div>
-<br>
-<hr>
-
-  <h2>Teaching</h2>
-<h3>Foundations of Data Science, The University of Edinburgh</h2>
-        <p>I have been running drop-in labs of up to 50 students for this course since 2023
-            covering data manipulation, visualisation and basic statistial and machine learning techniques in python.
-            I developed some <a href="https://github.com/Inf2-FDS">new material</a> for the 2025/26 run of the course.
+        <p>
+            I am a statistical ecology PhD student at the University of Edinburgh, 
+            supervised by Dr. Torben Sell and Dr. Hannah Wauchope. I'm interested in biodiversity monitoring, 
+            but specifically interested in the uncertainty quantification and robustness of the metrics involved.
+            I think it is extremely important that we can trust the metrics that we use, and that they are meaningful and helpful for management decisions.
+            
+            </p>
+        <p>
+            I'm fascinated by the use of innovative technologies for biodiversity monitoring and the construction of statistical frameworks around these technologies to aid our understanding of bias and uncertainty.
+        
         </p>
-        <h3>Bayesian Data Analysis, The University of Edinburgh</h3>
-  <p>Covering the use of modern libraries such as INLA, STAN and JAGS, I started tutoring for this course in 2026.</p>
-  <h3>Statistics (Year 2)</h3>
-  <p>I started tutoring two classes in 2026, covering introductory statistical theory and computation.</p>
-        <h3>Introductory Statistics Workshop, Royal Botanic Gardens Edinburgh</h2>
-        <p>In 2025, I developed and delivered a three-hour workshop introducing students on the Biodiversity and Taxonomy of Plants MSc to some basic data analysis, including hypothesis testing and regression, whilst covering key statistical theory.
+        <p>If anything on this page seems at all interesting to you, please reach out to me! Either contact me on <a href="https://www.linkedin.com/in/owen-pauptit/">Linked In</a> or send me an email on <a href="mailto:opauptit@ed.ac.uk">opauptit@ed.ac.uk</a></p>
+        <img src="bes.jpg" alt="Owen Pauptit giving a talk at the British Ecological Society Annual Meeting" class="hero-image">
+   
+        <p>I spend most of my weekends volunteering with local conservation groups, and am a committee member and task leader for the Lothians Conservation Volunteers, who specialise in invasive species removal and tree planting. 
+            I'm a big fan of most outdoor sports and hill running is a favourite pasttime of mine. 
         </p>
-        <h3>Discrete Mathematics and Probability, The University of Edinburgh</h2>
-        <p>I tutored two classes of up to 30 students for this course in both 2023 and 2024. Topics included proofs and basic probability theory.</p>
-        <h3>Cognitive Science, The University of Edinburgh</h2>
-        <p>I led drop-in labs of up to 30 students for this course in both 2024 and 2025, covering basic machine learning and programming skills.</p>
-<br>
- <hr>
+        <img src="carsegowan.jpg"  class="hero-image">  
 
-  
-  <h2>CV</h2>
+    </section>
 
-  <p>You can find my CV <a href="OwenPauptit_CV.pdf">here</a>.</p>
+    <section id="research">
+<h2>Research & Publications</h2>
 
-  <p>Links to my online profiles: <a href="https://www.linkedin.com/in/owen-pauptit/">Linked In</a>, <a href="https://scholar.google.co.uk/citations?user=dQcX5fUAAAAJ">Google Scholar</a>.</p>
-<br><hr><br><br>
+        <p>My primary research focusses on quantifying uncertainty in biodiversity metrics and understanding robustness to assumption violations. 
+            I'm currently looking at robust uncertainty quantification for abundance estimation of woodland birds using acoustic monitoring.
+        </p>
+
+        <h3>Publications</h3>
+
+        <h4>In peer review</h4>
 
 
-</div>
+        <div class="publication-item">
+            <h4>From Indicators to Credits: Assessing Ecological Robustness in Biodiversity Credit Methodologies (Review)</h4>
+            <div class="publication-meta">Ojha, M., Groth, M., zu Ermgassen, S., <b>Pauptit, O.</b>, Moorthy, S., Couti&ntilde;o, A., Feuerriegel, L., Bull, J., Rogan, M.,
+Baillie, J., Wauchope H., Malhi, Y. and Stevens, N.</div>
+        </div>
+
+        <div class="publication-item">
+            <h4>Assessing Ethnic Bias in Police Stop and Search in England and Wales</h4>
+            <div class="publication-meta"><b>Pauptit, O.</b>, Inacio De Carvalho, V., Lindgren, F., and Sterratt, D.</div>
+        </div>
+
+        <h4>Published</h4>
+
+        <div class="publication-item">
+            <h4>Environment Ensemble Models for Genomic Prediction in Common Bean (Phaseolus vulgaris L.)</h4>
+            <div class="publication-meta">Chiaravallotti, I., <b>Pauptit, O.</b>, and Hoyos-Villegas, V. (2025). The Plant Genome, 18, e70057.</div>
+            <a href="https://doi.org/10.1002/tpg2.70057" target="_blank">DOI: 10.1002/tpg2.70057</a>
+        </div>
+
+        <h3> Talks</h3>
+        <h4>Contributed Talks</h4>
+<div class="talk-item">
+            <h4>Bayesian Abundance Estimation from Passive Acoustic Monitoring</h4>
+            <div class="publication-meta">International Statistical Ecology Conference (2027)</div>
+            <div class="publication-meta">British Ecological Society Annual Meeting (2026)</div>
+        </div>
+        <h4>Invited Talks</h4>
+        <div class="talk-item">
+            <h4>Ethnic Bias in England and Wales Police Stop and Search – Can it be Explained by Relative Amount of Crime?</h4>
+            <div class="publication-meta">Royal Statistics Society, Edinburgh Local Group (2025)</div>
+            <div class="publication-meta">Institute for Adaptive and Neural Computation (2025)</div>
+        </div>
+    </section>
+
+    <section id="cv">
+        <div class="cv-section-group">
+            <h2>CV</h2>
+            <h3>Education and Research Experience</h3>
+            
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">PhD Statistics, E5 DTP</span>
+                    <span class="cv-date">2025 - 2029 (Expected)</span>
+                </div>
+                <span class="cv-subtitle">The University of Edinburgh, National Environmental Research Council</span>
+                <div class="cv-details">
+                    <ul>
+                        <li><strong>Thesis:</strong> Measuring the unmeasurable. Understanding uncertainty in biodiversity metrics</li>
+                        <li><strong>Supervisors:</strong> Dr. Torben Sell, Dr. Hannah Wauchope</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">B.Sc (Hons) Computer Science and Mathematics, First Class</span>
+                    <span class="cv-date">2021 - 2025</span>
+                </div>
+                <span class="cv-subtitle">The University of Edinburgh</span>
+                <div class="cv-details">
+                    <ul>
+                        <li><strong>Dissertation:</strong> A Hierarchical Bayesian Analysis of Racial Bias in UK Police Stop and Search</li>
+                        <li><strong>Supervisors:</strong> Dr. David Sterratt, Dr. Vanda Inacio De Carvalho, Prof. Finn Lindgren</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Research Intern, Mitacs</span>
+                    <span class="cv-date">2024</span>
+                </div>
+                <span class="cv-subtitle">McGill University</span>
+                <div class="cv-details">
+                    <ul>
+                        <li><strong>Project:</strong> Ensemble Deep Learning for Genomic Prediction in Common Bean</li>
+                        <li><strong>Supervisors:</strong> Prof. Valerio Hoyos-Villegas, Isabellea Chiaravalotti</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">A levels</span>
+                    <span class="cv-date">2019 - 2021</span>
+                </div>
+                <span class="cv-subtitle">Fallibroome High School</span>
+                <div class="cv-details">
+                    Computer Science A*, Mathematics A*, Physics A*, Chemistry A*
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-section-group">
+            <h3>Teaching</h3>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Tutor, Demonstrator and Teaching Assistant</span>
+                    <span class="cv-date">2023 - Present</span>
+                </div>
+                <span class="cv-subtitle">The University of Edinburgh</span>
+                <div class="cv-details">
+                    <ul>
+                        <li>As a tutor, lead labs, workshops and tutorials of groups of up to 70 students, of a range of levels of undergraduate courses (UG) and postgraduate masters courses (PG)</li>
+                        <li>As a teaching assistant (TA), developed new course materials</li>
+                    </ul>
+                    <br>
+                    <strong>Courses:</strong>
+                    <ul>
+                        <li>Foundations of Data Science (UG Informatics) - 2023/24, 2024/25, 2025/26, 2026/27</li>
+                        <li>Bayesian Theory (PG Mathematics) - 2026/27</li>
+                        <li>Machine Learning in Python (PG Mathematics) - 2026/27</li>
+                        <li>Bayesian Data Analysis (PG Mathematics) - 2025/26</li>
+                        <li>Statistics (Year 2) (UG Mathematics) - 2025/26</li>
+                        <li>Discrete Mathematics and Probability (UG Informatics) - 2023/24, 2024/25</li>
+                        <li>Cognitive Science (UG Informatics) - 2023/24, 2024/25</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">M.Sc Tutor</span>
+                    <span class="cv-date">May 2025</span>
+                </div>
+                <span class="cv-subtitle">The Royal Botanic Garden Edinburgh</span>
+                <div class="cv-details">
+                    Developed and delivered a 3-hour introductory statistics workshop to the Biodiversity and Taxonomy M.Sc cohort.
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-section-group">
+            <h3>Volunteering</h3>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Committee Member (Tools Officer) and Task Leader</span>
+                    <span class="cv-date">May 2025 - Present</span>
+                </div>
+                <span class="cv-subtitle">Lothians Conservation Volunteers</span>
+            </div>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Conservation Volunteer</span>
+                    <span class="cv-date">March 2024 - Present</span>
+                </div>
+                <span class="cv-subtitle">Lothians Conservation Volunteers</span>
+            </div>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Conservation Volunteer</span>
+                    <span class="cv-date">May 2024 - July 2024</span>
+                </div>
+                <span class="cv-subtitle">Morgan Arboretum, McGill University</span>
+            </div>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Volunteer Fundraiser</span>
+                    <span class="cv-date">October 2021 - June 2022</span>
+                </div>
+                <span class="cv-subtitle">Dig Deep, The University of Edinburgh</span>
+            </div>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Volunteer Computing Department Support</span>
+                    <span class="cv-date">September 2019 - August 2021</span>
+                </div>
+                <span class="cv-subtitle">Fallibroome High School</span>
+            </div>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Volunteer Swimming Instructor</span>
+                    <span class="cv-date">January 2017 - March 2020</span>
+                </div>
+                <span class="cv-subtitle">Macclesfield Amateur Swimming Club</span>
+            </div>
+        </div>
+
+        <div class="cv-section-group">
+            <h3>Certifications</h3>
+            <div class="cv-item">
+                <div class="cv-header">
+                    <span class="cv-title">Outdoor Emergency First Aid</span>
+                    <span class="cv-date">Issued December 2023, Renewed April 2026</span>
+                </div>
+                <span class="cv-subtitle">British Ambulance of Ski Patrollers, Edinburgh University Mountaineering Club</span>
+            </div>
+        </div>  
+    </section>
+
+</main>
+
+    <script src="script.js"></script>
 </body>
-
-<script src="style.js"></script>
+</html>
